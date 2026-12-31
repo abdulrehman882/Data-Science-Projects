@@ -1,0 +1,35 @@
+job,job_slug,city,median_monthly_pkr,average_monthly_pkr,p25_monthly_pkr,p75_monthly_pkr,salary_count,last_changed,page_url
+Accountant,accountant,Karachi,75000,97588,,,7,2026-12-10,https://paksalary.io/jobs/karachi/accountant
+Accountant,accountant,Lahore,90000,107500,,,6,2026-12-10,https://paksalary.io/jobs/lahore/accountant
+Accountant,accountant,Pakistan,87000,102008,74335,98750,14,2026-12-10,https://paksalary.io/jobs/pakistan/accountant
+Backend Developer,backend-developer,Islamabad,200000,229000,165000,267500,10,2026-12-10,https://paksalary.io/jobs/islamabad/backend-developer
+Backend Developer,backend-developer,Karachi,265000,368667,,,9,2026-12-10,https://paksalary.io/jobs/karachi/backend-developer
+Backend Developer,backend-developer,Lahore,161000,198867,116250,275000,10,2026-12-10,https://paksalary.io/jobs/lahore/backend-developer
+Backend Developer,backend-developer,Pakistan,200000,264247,120000,322500,31,2026-12-10,https://paksalary.io/jobs/pakistan/backend-developer
+Civil Engineer,civil-engineer,Pakistan,64000,72600,,,5,2026-12-10,https://paksalary.io/jobs/pakistan/civil-engineer
+Customer Service,customer-service,Pakistan,100000,105000,,,6,2026-12-10,https://paksalary.io/jobs/pakistan/customer-service
+Data Scientist,data-scientist,Pakistan,240000,266000,,,5,2026-12-10,https://paksalary.io/jobs/pakistan/data-scientist
+Frontend Developer,frontend-developer,Lahore,100000,229643,,,7,2026-12-10,https://paksalary.io/jobs/lahore/frontend-developer
+Frontend Developer,frontend-developer,Pakistan,150000,209493,100000,243050,14,2026-12-10,https://paksalary.io/jobs/pakistan/frontend-developer
+Full Stack Developer,full-stack-developer,Islamabad,170000,323000,,,5,2026-12-10,https://paksalary.io/jobs/islamabad/full-stack-developer
+Full Stack Developer,full-stack-developer,Karachi,125000,209200,,,5,2026-12-10,https://paksalary.io/jobs/karachi/full-stack-developer
+Full Stack Developer,full-stack-developer,Lahore,108750,182188,,,8,2026-12-10,https://paksalary.io/jobs/lahore/full-stack-developer
+Full Stack Developer,full-stack-developer,Pakistan,118750,228806,90000,244000,18,2026-12-10,https://paksalary.io/jobs/pakistan/full-stack-developer
+Graphic Designer,graphic-designer,Pakistan,78500,76200,68125,83750,10,2026-12-10,https://paksalary.io/jobs/pakistan/graphic-designer
+HR Manager,hr-manager,Karachi,105000,93500,,,5,2026-12-10,https://paksalary.io/jobs/karachi/hr-manager
+HR Manager,hr-manager,Pakistan,105000,112167,,,9,2026-12-10,https://paksalary.io/jobs/pakistan/hr-manager
+Machine Learning Engineer,machine-learning-engineer,Pakistan,140000,164800,,,5,2026-12-10,https://paksalary.io/jobs/pakistan/machine-learning-engineer
+Mobile Developer,mobile-developer,Lahore,190000,383143,,,7,2026-12-10,https://paksalary.io/jobs/lahore/mobile-developer
+Mobile Developer,mobile-developer,Pakistan,162500,326688,100000,520000,16,2026-12-10,https://paksalary.io/jobs/pakistan/mobile-developer
+Product Manager,product-manager,Pakistan,390000,635000,,,5,2026-12-10,https://paksalary.io/jobs/pakistan/product-manager
+QA Engineer,qa-engineer,Pakistan,220000,271689,,,9,2026-12-10,https://paksalary.io/jobs/pakistan/qa-engineer
+Social Media Manager,social-media-manager,Lahore,67500,64667,,,6,2026-12-10,https://paksalary.io/jobs/lahore/social-media-manager
+Social Media Manager,social-media-manager,Pakistan,70000,72800,65000,85000,10,2026-12-10,https://paksalary.io/jobs/pakistan/social-media-manager
+Software Engineer,software-engineer,Islamabad,200000,238588,150000,320000,17,2026-12-10,https://paksalary.io/jobs/islamabad/software-engineer
+Software Engineer,software-engineer,Karachi,85000,233600,55000,343500,15,2026-12-10,https://paksalary.io/jobs/karachi/software-engineer
+Software Engineer,software-engineer,Lahore,206000,271154,175000,350000,13,2026-12-10,https://paksalary.io/jobs/lahore/software-engineer
+Software Engineer,software-engineer,Pakistan,200000,242234,100000,345000,47,2026-12-10,https://paksalary.io/jobs/pakistan/software-engineer
+UI UX Designer,uiux-designer,Karachi,65000,72056,,,9,2026-12-10,https://paksalary.io/jobs/karachi/uiux-designer
+UI UX Designer,uiux-designer,Lahore,112500,141900,82500,165500,10,2026-12-10,https://paksalary.io/jobs/lahore/uiux-designer
+UI UX Designer,uiux-designer,Pakistan,80000,108816,57500,120000,19,2026-12-10,https://paksalary.io/jobs/pakistan/uiux-designer
+Video Editor,video-editor,Pakistan,80000,88864,70000,87500,11,2026-12-10,https://paksalary.io/jobs/pakistan/video-editor
